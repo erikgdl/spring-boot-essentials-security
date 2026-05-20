@@ -5,7 +5,7 @@ spring:
   application:
     name: spring-boot-essentials-jpa
   datasource:
-    url: jdbc:postgresql://localhost:5432/gym
+    url: jdbc:postgresql://localhost:5432/gym_security
     username: ${DATABASE_USERNAME}
     password: ${DATABASE_PASSWORD}
 
@@ -17,3 +17,7 @@ spring:
       hibernate:
         dialect: org.hibernate.dialect.PostgreSQLDialect
         format_sql: true
+
+jwt:
+  expiration: ${JWT_EXPIRATION:900000}
+  key: ${JWT_KEY:d_HZaqFtFSIjOJ#Ng5=KRHftXn-jBNc$4&lA6WJkUlNRgJDA8T02qC!UQ!dflg5J!zow9fEuNDyiVu#c6aF&H1eoDKSjTaGhoLhGtRZFNdd_umEmV=OJlo6#lHUE6wVGRqYuRnL9KRF8CsXxQ6v1EzX7MJfZ&AACIPNI1QyNOIN&xbAy0yO7RQJiyhgXfb2I5#ZRnt8YTQX&iXVmugcP8vs8Pm2804!0iJacBHIFzScpEIlPJwNNBe8fY8znPXE2XYMKVZ8qdV1kQBjQ1ZoKnF3cy8$2WO_bO!q!JIUqSvk!6mv3tbyget2DCZDl0d8!rGC9-8rAMfEO2fxybLn-i7sy}

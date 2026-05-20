@@ -1,11 +1,9 @@
 package br.com.erikyl.spring_boot_essentials.database.model;
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.*;
 import lombok.*;
 
 import java.math.BigDecimal;
-import java.util.UUID;
 
 @Entity
 @Table(name = "avaliacoes_fisicas")

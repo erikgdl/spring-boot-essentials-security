@@ -7,7 +7,6 @@ import br.com.erikyl.spring_boot_essentials.database.repository.IAlunosRepositor
 import br.com.erikyl.spring_boot_essentials.database.repository.IAvaliacoesFisicasRepository;
 import br.com.erikyl.spring_boot_essentials.database.repository.ITreinosRepository;
 import br.com.erikyl.spring_boot_essentials.dto.AlunosDto;
-import br.com.erikyl.spring_boot_essentials.dto.AvaliacaoFisicaDto;
 import br.com.erikyl.spring_boot_essentials.exception.BadRequestException;
 import br.com.erikyl.spring_boot_essentials.exception.NotFoundException;
 import lombok.RequiredArgsConstructor;

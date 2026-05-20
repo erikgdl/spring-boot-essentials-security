@@ -1,11 +1,8 @@
 package br.com.erikyl.spring_boot_essentials.controller;
 
-import br.com.erikyl.spring_boot_essentials.database.model.AvaliacoesFisicasEntity;
-import br.com.erikyl.spring_boot_essentials.dto.AlunosDto;
 import br.com.erikyl.spring_boot_essentials.dto.TreinoDto;
 import br.com.erikyl.spring_boot_essentials.exception.BadRequestException;
 import br.com.erikyl.spring_boot_essentials.exception.NotFoundException;
-import br.com.erikyl.spring_boot_essentials.service.AlunosService;
 import br.com.erikyl.spring_boot_essentials.service.TreinoService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

@@ -8,10 +8,10 @@ import br.com.erikyl.spring_boot_essentials.service.AlunosService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.List;
 
 @RestController
 @RequestMapping("v1/alunos")
@@ -27,6 +27,7 @@ public class AlunosController {
         alunosService.criarAluno(alunosDto);
     }
 
+    @PreAuthorize("#alunoId == authentication.principal.id or hasRole('ADMIN')")
     @GetMapping("/{alunoId}/avaliacao")
     public AvaliacoesFisicasEntity getAvaliacaoFisica(@PathVariable Integer alunoId) throws NotFoundException {
         return alunosService.getAvaliacoesFisicas(alunoId);
